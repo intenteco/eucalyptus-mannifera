@@ -1,0 +1,21 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/eucalyptus-mannifera> a eco:WoodyCanopySpecimen ;
+    dct:title "Eucalyptus mannifera (Brittle gum)" ;
+    dwc:scientificName "Eucalyptus mannifera" ;
+    dwc:vernacularName "Brittle gum" ;
+    dwc:order "Myrtales" ;
+    dwc:family "Myrtaceae" ;
+    eco:adultHeightM "18.0"^^xsd:decimal ;
+    eco:canopyWidthM "9.9"^^xsd:decimal ;
+    eco:rootDepthM "2.52"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:swayHz "0.24"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-mannifera#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-mannifera#socket_blossom> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-mannifera#socket_root> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-mannifera#socket_inspect> .
