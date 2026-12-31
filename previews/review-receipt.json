@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1655616,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-mannifera\\dist\\eucalyptus-mannifera.10d",
+    "path": "\\/?/<workspace>/eco-intent/eucalyptus-mannifera/dist/eucalyptus-mannifera.10d",
     "sha256": "0d0cb8bc9843bbd46e1c2c6f9ed612ce593cefd7efc265dadc025e1f1f0fe214"
   },
   "textures": {

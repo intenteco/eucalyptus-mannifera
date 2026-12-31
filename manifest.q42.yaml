@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/eucalyptus-mannifera"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/eucalyptus-mannifera"
 "@type": "HypermediaAssetManifest"
 name: "eucalyptus-mannifera"
 slug: "eucalyptus-mannifera"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:8e3797b0280ee00c4021cf7d8bb6a27b6ee1d405a28868d0d2314572824b9410"
   pre_upgrade_sha256: "8e3797b0280ee00c4021cf7d8bb6a27b6ee1d405a28868d0d2314572824b9410"
+
+spatial_boundaries:
+  aabb_min_m: [-5.8965, -0.0008, -5.8457]
+  aabb_max_m: [5.8878, 17.4244, 5.8266]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
