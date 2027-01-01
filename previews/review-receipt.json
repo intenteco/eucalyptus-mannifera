@@ -2,24 +2,24 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      5.903540134429932,
-      17.43843650817871,
-      5.836850166320801
+      5.890371322631836,
+      17.440214157104492,
+      5.826536178588867
     ],
     "bounds_min": [
-      -5.905700206756592,
-      0.0,
-      -5.84344482421875
+      -5.895410060882568,
+      -0.00048548367340117693,
+      -5.83698844909668
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 33.98310089111328,
+    "camera_distance": 33.95772171020508,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      -0.0010800361633300781,
-      8.719218254089355,
-      -0.0032973289489746094
+      -0.002519369125366211,
+      8.719863891601562,
+      -0.00522613525390625
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 64,
     "lighting": {
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 33.98310089111328,
+    "requested_camera_distance": 33.95772171020508,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 123424,
-    "vertex_count": 62452,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 8986,
+    "vertex_count": 5233,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 1655616,
-    "path": "\\/?/<workspace>/eco-intent/eucalyptus-mannifera/dist/eucalyptus-mannifera.10d",
-    "sha256": "0d0cb8bc9843bbd46e1c2c6f9ed612ce593cefd7efc265dadc025e1f1f0fe214"
+    "bytes": 1396864,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\eucalyptus-mannifera\\subd\\export\\eucalyptus-mannifera-pbr.10d",
+    "sha256": "ae64e5afe0a55a5fdf7a162ce962bc52b2e5dc5365932deec51e77a53b2d8e92"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 328342,
-      "camera_distance_applied": 33.98310089111328,
-      "camera_distance_requested": 33.98310089111328,
+      "bytes": 4918818,
+      "camera_distance_applied": 33.95772171020508,
+      "camera_distance_requested": 33.95772171020508,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        -0.0010800361633300781,
-        8.719218254089355,
-        -0.0032973289489746094
+        -0.002519369125366211,
+        8.719863891601562,
+        -0.00522613525390625
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "edb0a39741824b06e71181edd1d1f16f3539581afa599122ec63ecc8f4185355",
+      "sha256": "553bcd18d6fe87c1e3db3188e6e7005dded34fa676259005c9090e6d1c1ce2a0",
       "width": 2048
     },
     {
-      "bytes": 319145,
-      "camera_distance_applied": 33.98310089111328,
-      "camera_distance_requested": 33.98310089111328,
+      "bytes": 4901128,
+      "camera_distance_applied": 33.95772171020508,
+      "camera_distance_requested": 33.95772171020508,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.0010800361633300781,
-        8.719218254089355,
-        -0.0032973289489746094
+        -0.002519369125366211,
+        8.719863891601562,
+        -0.00522613525390625
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "94c2e90765e3c7d1a0f3595d1b990661e017333302cfc795abbeadbeaf022790",
+      "sha256": "8e69b77d8d7e0f1cc3f35a06f204100085d7731125667715b8ffa764c562fff8",
       "width": 2048
     },
     {
-      "bytes": 318572,
-      "camera_distance_applied": 33.98310089111328,
-      "camera_distance_requested": 33.98310089111328,
+      "bytes": 4903880,
+      "camera_distance_applied": 33.95772171020508,
+      "camera_distance_requested": 33.95772171020508,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.0010800361633300781,
-        8.719218254089355,
-        -0.0032973289489746094
+        -0.002519369125366211,
+        8.719863891601562,
+        -0.00522613525390625
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "f1e2f7d6aedc587d480e95e6f9697c3fc275ad8a69dec5f5a1d99148665de0b6",
+      "sha256": "d8ef9a4d1b6f6ef39e3c32f7b8085e4c4ed9836681b51344aa3ca5013c3fb1ac",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-25",
-  "slug": "eucalyptus-mannifera",
-  "inspected_by_generator": false
+  ]
 }
