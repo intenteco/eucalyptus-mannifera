@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1400704,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-mannifera\\dist\\eucalyptus-mannifera-pbr.10d",
+    "path": "eucalyptus-mannifera/dist/eucalyptus-mannifera-pbr.10d",
     "sha256": "8f56f945e901bf1b6939827a933d9289db7b9ff5c30d533a3991390f8a371675"
   },
   "textures": {
     "asset_key": "outputs/eucalyptus-mannifera-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-mannifera\\dist\\eucalyptus-mannifera.hmc",
+    "hmc_path": "eucalyptus-mannifera/dist/eucalyptus-mannifera.hmc",
     "hmc_sha256": "7c32d2c855fea4de12bc3f209010c75b890cdcdaf5b50b643424c51884c6b45d",
     "requested": 0,
     "resident": 0
